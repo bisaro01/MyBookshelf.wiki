@@ -1,6 +1,6 @@
 ## Functional Requirements (FR)
 **FR1:** The app shall allow a user to manage a personal library of books.
-* #1 (v 1.0) **US1:** As a user, I want to be able to add a book to my library, so that i can keep track of books i am interested in.
+* [#1](https://github.com/bisaro01/MyBookshelf/issues/1) (v 1.0) **US1:** As a user, I want to be able to add a book to my library, so that i can keep track of books i am interested in.
 
 * **US2:** As a user, I want to be able to edit information about a book so that i can correct or update it.
 
